@@ -2,6 +2,11 @@
 
 Tools zum Herunterladen und Durchsuchen deutscher Gesetze von gesetze-im-internet.de.
 
+**Features:**
+- 🐚 Shell-Scripts für lokale Nutzung
+- 🤖 MCP Server für KI-Integration (Claude Code)
+- 🐳 Docker Container für einfache Bereitstellung
+
 ## Voraussetzungen
 
 ```bash
@@ -63,3 +68,26 @@ laws/
 ```
 
 Alle XML-Dateien werden automatisch formatiert.
+
+## MCP Server (Claude Code Integration)
+
+### Setup
+```bash
+# Container starten
+docker-compose up -d
+
+# MCP Server hinzufügen
+claude mcp add german-law -- docker exec -i german-law-mcp-server node src/index.js
+```
+
+### Verfügbare MCP Tools
+- `download_law` - Gesetz herunterladen
+- `get_paragraph` - Paragraph extrahieren (mit Absatz-Filter)
+- `list_contents` - Inhaltsverzeichnis anzeigen
+
+### Beispiele in Claude Code
+```
+Lade das EStG herunter und zeige mir Paragraph 70 Absatz 1
+```
+
+**Volume-Binding:** `./laws` ist automatisch mit dem Container synchronisiert.

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "german-law": {
+      "command": "docker",
+      "args": [
+        "exec",
+        "-i",
+        "german-law-mcp-server",
+        "node",
+        "src/index.js"
+      ],
+      "cwd": "/home/user/Documents/Papierkram/Kindergeld/Stellungnahme/mcp"
+    }
+  }
+}
