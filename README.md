@@ -2,11 +2,6 @@
 
 Tools zum Herunterladen und Durchsuchen deutscher Gesetze von gesetze-im-internet.de.
 
-**Features:**
-- 🐚 Shell-Scripts für lokale Nutzung
-- 🤖 MCP Server für KI-Integration (Claude Code)
-- 🐳 Docker Container für einfache Bereitstellung
-
 ## Voraussetzungen
 
 ```bash
